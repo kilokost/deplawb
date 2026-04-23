@@ -1,0 +1,91 @@
+{
+  "name": "@deplawb/core",
+  "version": "0.1.0",
+  "description": "Core protocol library and CLI for deplawb — verifiable decentralized package registry on Base L2",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./did": {
+      "types": "./dist/did.d.ts",
+      "import": "./dist/did.js"
+    },
+    "./keys": {
+      "types": "./dist/keys.d.ts",
+      "import": "./dist/keys.js"
+    },
+    "./ref": {
+      "types": "./dist/ref.d.ts",
+      "import": "./dist/ref.js"
+    },
+    "./cid": {
+      "types": "./dist/cid.d.ts",
+      "import": "./dist/cid.js"
+    },
+    "./ucan": {
+      "types": "./dist/ucan.d.ts",
+      "import": "./dist/ucan.js"
+    },
+    "./verify": {
+      "types": "./dist/verify.d.ts",
+      "import": "./dist/verify.js"
+    },
+    "./basenames": {
+      "types": "./dist/basenames.d.ts",
+      "import": "./dist/basenames.js"
+    },
+    "./ipfs": {
+      "types": "./dist/ipfs.d.ts",
+      "import": "./dist/ipfs.js"
+    }
+  },
+  "bin": {
+    "deplawb": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "package-registry",
+    "supply-chain",
+    "ed25519",
+    "did",
+    "did-key",
+    "ucan",
+    "ipfs",
+    "cid",
+    "base-l2",
+    "ens",
+    "verifiable",
+    "cryptographic"
+  ],
+  "author": "deplawb contributors",
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@noble/curves": "^1.6.0",
+    "@noble/hashes": "^1.5.0",
+    "multiformats": "^13.3.1",
+    "viem": "^2.21.45"
+  },
+  "devDependencies": {
+    "@types/node": "^22.9.0",
+    "typescript": "^5.6.3",
+    "vitest": "^2.1.5"
+  }
+}
