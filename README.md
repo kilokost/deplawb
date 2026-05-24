@@ -1,11 +1,19 @@
 # @deplawb/core
 
-Verifiable decentralized package registry — core protocol library and CLI.
+**Decentralized package registry on the gitlawb substrate. Every version
+signed, every install verified.**
 
 ```
 ed25519  ·  did:key  ·  CIDv1  ·  signed ref-update certificates
 UCAN delegation  ·  Base L2 ENS resolution  ·  public IPFS gateways
 ```
+
+| | |
+|---|---|
+| **Site**     | [deplawb.xyz](https://deplawb.xyz) |
+| **Source**   | [github.com/kilokost/deplawb](https://github.com/kilokost/deplawb) |
+| **X**        | [@deplawb](https://x.com/deplawb) |
+| **Telegram** | [t.me/deplawb](https://t.me/deplawb) |
 
 A package is a DID. A version is a signed ref-update certificate. An install
 is a cryptographic verification. There is no central server, no account that
@@ -362,6 +370,18 @@ provider's API surface for no protocol-level gain.
 Run `pnpm install && pnpm test` before sending a patch. The repository
 follows conventional commits (`feat:`, `fix:`, `chore:`, `docs:`,
 `test:`). Type-check is enforced with `pnpm typecheck`.
+
+---
+
+## Links
+
+- Site: **[deplawb.xyz](https://deplawb.xyz)** — mainnet landing, live Base
+  RPC pulse, registry comparison
+- Source: **[github.com/kilokost/deplawb](https://github.com/kilokost/deplawb)**
+- X: **[@deplawb](https://x.com/deplawb)** — protocol announcements,
+  cryptographic primitives, ecosystem
+- Telegram: **[t.me/deplawb](https://t.me/deplawb)** — developer chat,
+  integration questions
 
 ---
 
